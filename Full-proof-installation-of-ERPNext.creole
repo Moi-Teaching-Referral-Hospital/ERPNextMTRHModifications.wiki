@@ -52,3 +52,11 @@ For development: Go to your bench folder (frappe-bench by default) and start the
 {{{bench start}}}
 
 For production: Your process will be setup and managed by nginx and supervisor. Checkout Setup Production for more information.
+
+Installing an app in a site(destination_site) from an app in another site(source_site) using GitHub
+
+Go to the source site and export fixtures:
+{{{bench --site[source_site] export-fixtures}}}
+Add the changes to the local repo
+{{{cd [frappeinstallation/apps folder]}}}
+{{{git add .}}}
